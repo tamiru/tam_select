@@ -91,7 +91,7 @@ jobs:
           esac
       - name: Configure RubyGems credentials
         if: steps.published.outputs.already == 'false'
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
       - name: Publish to RubyGems
         if: steps.published.outputs.already == 'false'
         run: gem push "pkg/tam_select-${version}.gem" --host https://rubygems.org </dev/null
